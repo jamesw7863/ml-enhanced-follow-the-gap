@@ -1,0 +1,28 @@
+\begin{table}[htbp]
+\centering
+\small
+\begin{tabular}{lrrrr}
+\toprule
+Model & Clean acc. & Clean FS & Extra. acc. & Extra. FS \\
+\midrule
+Linear logistic & 97.49\% & 4.68\% & 85.41\% & 24.82\% \\
+Quadratic logistic & 99.85\% & 0.25\% & 95.42\% & 7.79\% \\
+RBF SVM & 99.90\% & 0.10\% & 88.46\% & 4.55\% \\
+Small MLP & 99.85\% & 0.20\% & 91.75\% & 14.03\% \\
+\bottomrule
+\end{tabular}
+\caption{Clean and extrapolation test results. FS denotes the false-safe rate.}
+\label{tab:results}
+\end{table}
+
+\subsection{Clean classification}
+The highest clean-test accuracy was obtained by RBF SVM, with an accuracy of 99.90\%. The decision-boundary plots provide a geometric interpretation of the classification results.
+
+\subsection{Extrapolation}
+The highest accuracy on unseen velocities was obtained by Quadratic logistic (95.42\%). The lowest extrapolation false-safe rate was obtained by RBF SVM (4.55\%). These results illustrate that interpolation and extrapolation are distinct evaluation problems.
+
+\subsection{Sensor noise}
+For Linear logistic, the false-safe rate was 4.68\% without measurement noise and 8.03\% at the highest tested noise level.
+For Quadratic logistic, the false-safe rate was 0.25\% without measurement noise and 7.37\% at the highest tested noise level.
+For RBF SVM, the false-safe rate was 0.10\% without measurement noise and 7.40\% at the highest tested noise level.
+For Small MLP, the false-safe rate was 0.20\% without measurement noise and 7.33\% at the highest tested noise level.

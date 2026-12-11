@@ -1,0 +1,11 @@
+{
+  "seed": 4112,
+  "n_samples": 24000,
+  "reaction_delay_seconds": 0.25,
+  "braking_deceleration_mps2": 6.0,
+  "training_samples": 16800,
+  "test_samples": 7200,
+  "extrapolation_training_samples": 14926,
+  "extrapolation_test_samples": 6024,
+  "noise_repetitions": 10
+}
