@@ -77,7 +77,3 @@ The experiment pipeline uses a fixed random seed of 4112 and generates synthetic
 This project is a theoretical and computational investigation inspired by F1TENTH autonomous racing and Follow-the-Gap obstacle avoidance.
 
 The experiments use synthetic data and do not constitute physical vehicle validation, ROS2 deployment, or formal safety certification.
-
-## AI Assistance
-
-OpenAI ChatGPT assisted with project formulation, code drafting, mathematical exposition, and documentation. Experimental metrics were obtained through execution of the experiment pipeline.
